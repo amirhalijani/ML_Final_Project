@@ -114,8 +114,8 @@ File names may differ depending on the final notebook and report versions includ
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repository>.git
-cd <your-repository>
+git clone https://github.com/amirhalijani/ML_Final_Project.git
+cd ML_Final_Project
 ```
 
 ### 2. Create an environment
