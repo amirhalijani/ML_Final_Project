@@ -93,8 +93,6 @@ Because RCV1 is multi-label, clustering evaluation uses an explicit pairwise con
 
 ## 📂 Repository Structure
 
-A suggested repository layout:
-
 ```text
 .
 ├── ML_Final_Project.ipynb       # Main experimental notebook
@@ -106,8 +104,6 @@ A suggested repository layout:
 ├── README.md
 └── requirements.txt             # Python dependencies
 ```
-
-File names may differ depending on the final notebook and report versions included in the repository.
 
 ## 🚀 Getting Started
 
@@ -195,8 +191,6 @@ Use the accompanying report and exported result files for the measured performan
 ## 📄 Project Report
 
 A companion report is provided with the project to document the methodology, experimental protocol, evaluation metrics, results, discussion, and limitations.
-
-Suggested location:
 
 ```text
 report/ML_Final_Project_Report_With_Results.docx
